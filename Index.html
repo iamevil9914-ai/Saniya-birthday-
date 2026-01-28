@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Dr Saniya 🎉</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    .card {
+      background: white;
+      padding: 35px;
+      border-radius: 22px;
+      text-align: center;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+      animation: pop 1s ease-out;
+      max-width: 420px;
+      position: relative;
+      z-index: 2;
+    }
+
+    h1 {
+      font-size: 2.3rem;
+      margin-bottom: 5px;
+      color: #ff4b5c;
+    }
+
+    h2 {
+      font-size: 1.6rem;
+      margin-bottom: 10px;
+      color: #333;
+    }
+
+    h3 {
+      font-size: 1.1rem;
+      margin-bottom: 20px;
+      color: #666;
+      font-weight: normal;
+    }
+
+    p {
+      font-size: 1rem;
+      color: #555;
+      line-height: 1.6;
+    }
+
+    /* Anime girl cake cutting animation */
+    .anime-scene {
+      margin: 20px auto;
+      width: 200px;
+      height: 220px;
+      position: relative;
+    }
+
+    .girl {
+      position: absolute;
+      bottom: 40px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 5rem;
+      animation: wave 2s infinite;
+    }
+
+    .knife {
+      position: absolute;
+      bottom: 90px;
+      left: 60%;
+      font-size: 2rem;
+      animation: cut 2s infinite;
+    }
+
+    .cake {
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 4rem;
+      animation: bounce 2s infinite;
+    }
+
+    @keyframes wave {
+      0%, 100% { transform: translateX(-50%) rotate(0deg); }
+      50% { transform: translateX(-50%) rotate(5deg); }
+    }
+
+    @keyframes cut {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(10px); }
+      100% { transform: translateY(0); }
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateX(-50%) translateY(0); }
+      50% { transform: translateX(-50%) translateY(-8px); }
+    }
+
+    .footer {
+      margin-top: 18px;
+      font-size: 0.95rem;
+      color: #777;
+      font-style: italic;
+    }
+
+    @keyframes pop {
+      0% { transform: scale(0.5); opacity: 0; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+
+    /* Balloons */
+    .balloon {
+      position: absolute;
+      bottom: -150px;
+      width: 60px;
+      height: 80px;
+      border-radius: 50%;
+      animation: float 8s infinite ease-in;
+      z-index: 1;
+    }
+
+    .balloon::after {
+      content: '';
+      position: absolute;
+      bottom: -40px;
+      left: 50%;
+      width: 2px;
+      height: 40px;
+      background: #555;
+    }
+
+    .balloon:nth-child(1) { left: 10%; animation-delay: 0s; background: #ff4b5c; }
+    .balloon:nth-child(2) { left: 30%; animation-delay: 2s; background: #ffd93d; }
+    .balloon:nth-child(3) { left: 60%; animation-delay: 4s; background: #6a89cc; }
+    .balloon:nth-child(4) { left: 80%; animation-delay: 1s; background: #38ada9; }
+
+    @keyframes float {
+      0% { transform: translateY(0); opacity: 1; }
+      100% { transform: translateY(-120vh); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="balloon"></div>
+  <div class="balloon"></div>
+  <div class="balloon"></div>
+  <div class="balloon"></div>
+
+  <div class="card">
+    <h1>🎉 Happy Birthday 🎉</h1>
+    <h2>Dr. Saniya 💖</h2>
+    <h3>Wishing you health, happiness & success always</h3>
+
+    <div class="anime-scene">
+      <div class="girl">👩‍🎨</div>
+      <div class="knife">🔪</div>
+      <div class="cake">🎂</div>
+    </div>
+
+    <p>
+      May your life be as beautiful as your smile,<br>
+      your career as bright as your dedication,<br>
+      and your days filled with peace and joy.
+    </p>
+
+    <div class="footer">
+      — With warm wishes from <b>Dr. SRG</b> 🌸
+    </div>
+  </div>
+
+</body>
+</html>
